@@ -1,13 +1,13 @@
 {
-    "total_entries": 352,
-    "unique_channels": 343,
+    "total_entries": 356,
+    "unique_channels": 347,
     "channels_with_multiple_servers": 9,
-    "total_servers": 352,
+    "total_servers": 356,
     "channels_with_headers": 44,
     "total_headers": 44,
     "groups": {
         "Welcome To Playz Tv New App": 1,
-        "Live Event": 1,
+        "Live Event": 5,
         "Akash Go": 3,
         "Bangla": 36,
         "Sports": 51,
@@ -32,7 +32,7 @@
         "Others": 1,
         "Infotainment": 1
     },
-    "last_updated": "2026-12-05T18:39:46+00:00",
+    "last_updated": "2026-12-06T01:21:26+00:00",
     "source": "BD.m3u",
     "url": "https://github.com/abusaeeidx/IPTV-Scraper-Zilla/blob/main/BD.m3u"
 }
