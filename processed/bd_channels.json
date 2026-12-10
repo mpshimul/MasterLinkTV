@@ -1,13 +1,14 @@
 {
     "statistics": {
-        "total_entries": 328,
-        "unique_channels": 320,
+        "total_entries": 333,
+        "unique_channels": 325,
         "channels_with_multiple_servers": 8,
-        "total_servers": 328,
+        "total_servers": 333,
         "channels_with_headers": 40,
         "total_headers": 40,
         "groups": {
             "Welcome To Playz Tv New App": 1,
+            "Live Event": 6,
             "Akash Go": 3,
             "Bangla": 36,
             "Sports": 51,
@@ -26,12 +27,12 @@
             "Football": 6,
             "Cricket": 7,
             "Promo": 1,
-            "Unknown": 5,
+            "Unknown": 4,
             "India": 4,
             "Others": 1,
             "Infotainment": 1
         },
-        "last_updated": "2026-12-09T13:57:58+00:00",
+        "last_updated": "2026-12-10T04:53:23+00:00",
         "source": "BD.m3u",
         "url": "https://github.com/abusaeeidx/IPTV-Scraper-Zilla/blob/main/BD.m3u"
     },
@@ -51,6 +52,114 @@
                     "source_file": "BD.m3u",
                     "server_number": 1,
                     "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fplayztv.pages.dev%2Fpromo%2Fmaster.m3u8"
+                }
+            ]
+        },
+        "mohun_bagan_super_giant_vs_bengaluru_fc_9_dec_2026_eng_mg_indian_super_league_2026_27_live_event": {
+            "id": "mohun_bagan_super_giant_vs_bengaluru_fc_9_dec_2026",
+            "name": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [ENG] - MG Indian Super League 2026-27",
+            "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg",
+            "group": "Live Event",
+            "quality": "Unknown",
+            "servers": [
+                {
+                    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796865605~acl=/*~id=02304945348452418628990551793640~hmac=e3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e",
+                    "quality": "Unknown",
+                    "priority": 1,
+                    "headers": [],
+                    "source_file": "BD.m3u",
+                    "server_number": 1,
+                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fsonyeventsglobal.akamaized.net%2Fhls%2Flive%2F2022320%2FFootlive0912%2FENG%2Fstd_lrh-800300010.m3u8%3Fhdnea%3Dexp%3D1796865605%7Eacl%3D%2F%2A%7Eid%3D02304945348452418628990551793640%7Ehmac%3De3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e"
+                }
+            ]
+        },
+        "mohun_bagan_super_giant_vs_bengaluru_fc_9_dec_2026_hin_mg_indian_super_league_2026_27_live_event": {
+            "id": "mohun_bagan_super_giant_vs_bengaluru_fc_9_dec_2026",
+            "name": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [HIN] - MG Indian Super League 2026-27",
+            "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg",
+            "group": "Live Event",
+            "quality": "Unknown",
+            "servers": [
+                {
+                    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796865605~acl=/*~id=02304945348452418628990551793640~hmac=e3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e",
+                    "quality": "Unknown",
+                    "priority": 1,
+                    "headers": [],
+                    "source_file": "BD.m3u",
+                    "server_number": 1,
+                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fsonyeventsglobal.akamaized.net%2Fhls%2Flive%2F2037139%2FFootlive0912%2FHIN%2Fstd_lrh-800300010.m3u8%3Fhdnea%3Dexp%3D1796865605%7Eacl%3D%2F%2A%7Eid%3D02304945348452418628990551793640%7Ehmac%3De3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e"
+                }
+            ]
+        },
+        "mohun_bagan_super_giant_vs_bengaluru_fc_9_dec_2026_ben_mg_indian_super_league_2026_27_live_event": {
+            "id": "mohun_bagan_super_giant_vs_bengaluru_fc_9_dec_2026",
+            "name": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [BEN] - MG Indian Super League 2026-27",
+            "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg",
+            "group": "Live Event",
+            "quality": "Unknown",
+            "servers": [
+                {
+                    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796865605~acl=/*~id=02304945348452418628990551793640~hmac=e3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e",
+                    "quality": "Unknown",
+                    "priority": 1,
+                    "headers": [],
+                    "source_file": "BD.m3u",
+                    "server_number": 1,
+                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fsonyeventsglobal.akamaized.net%2Fhls%2Flive%2F2022322%2FFootlive0912%2FBEN%2Fstd_lrh-800300010.m3u8%3Fhdnea%3Dexp%3D1796865605%7Eacl%3D%2F%2A%7Eid%3D02304945348452418628990551793640%7Ehmac%3De3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e"
+                }
+            ]
+        },
+        "odisha_fc_vs_fc_goa_9_dec_2026_eng_mg_indian_super_league_2026_27_live_event": {
+            "id": "odisha_fc_vs_fc_goa_9_dec_2026_eng_mg_indian_super",
+            "name": "Odisha FC vs FC Goa - 9 Dec 2026 [ENG] - MG Indian Super League 2026-27",
+            "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030324/179592917489271_ISL26_OdishaFC_vs_FC_Goa_live_landscape_thumb.jpg",
+            "group": "Live Event",
+            "quality": "Unknown",
+            "servers": [
+                {
+                    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796865605~acl=/*~id=02304945348452418628990551793640~hmac=e3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e",
+                    "quality": "Unknown",
+                    "priority": 1,
+                    "headers": [],
+                    "source_file": "BD.m3u",
+                    "server_number": 1,
+                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fsonyeventsglobal.akamaized.net%2Fhls%2Flive%2F2018458%2FFootlive0912%2FENG%2Fstd_lrh-800300010.m3u8%3Fhdnea%3Dexp%3D1796865605%7Eacl%3D%2F%2A%7Eid%3D02304945348452418628990551793640%7Ehmac%3De3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e"
+                }
+            ]
+        },
+        "odisha_fc_vs_fc_goa_9_dec_2026_hin_mg_indian_super_league_2026_27_live_event": {
+            "id": "odisha_fc_vs_fc_goa_9_dec_2026_hin_mg_indian_super",
+            "name": "Odisha FC vs FC Goa - 9 Dec 2026 [HIN] - MG Indian Super League 2026-27",
+            "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030324/179592917489271_ISL26_OdishaFC_vs_FC_Goa_live_landscape_thumb.jpg",
+            "group": "Live Event",
+            "quality": "Unknown",
+            "servers": [
+                {
+                    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796865605~acl=/*~id=02304945348452418628990551793640~hmac=e3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e",
+                    "quality": "Unknown",
+                    "priority": 1,
+                    "headers": [],
+                    "source_file": "BD.m3u",
+                    "server_number": 1,
+                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fsonyeventsglobal.akamaized.net%2Fhls%2Flive%2F2022316%2FFootlive0912%2FHIN%2Fstd_lrh-800300010.m3u8%3Fhdnea%3Dexp%3D1796865605%7Eacl%3D%2F%2A%7Eid%3D02304945348452418628990551793640%7Ehmac%3De3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e"
+                }
+            ]
+        },
+        "arsenal_vs_real_madrid_9_dec_2026_eng_uefa_youth_league_2026_27_live_event": {
+            "id": "arsenal_vs_real_madrid_9_dec_2026_eng_uefa_youth_l",
+            "name": "Arsenal vs Real Madrid - 9 Dec 2026 [ENG] - UEFA Youth League 2026-27",
+            "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796014647537384_UYL26_MD6_Arsenal_vs_Real_Madrid_landscape_thumb.jpg",
+            "group": "Live Event",
+            "quality": "Unknown",
+            "servers": [
+                {
+                    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796865605~acl=/*~id=02304945348452418628990551793640~hmac=e3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e",
+                    "quality": "Unknown",
+                    "priority": 1,
+                    "headers": [],
+                    "source_file": "BD.m3u",
+                    "server_number": 1,
+                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fsonyeventsglobal.akamaized.net%2Fhls%2Flive%2F2022317%2FFootlive0912%2FENG%2Fstd_lrh-800300010.m3u8%3Fhdnea%3Dexp%3D1796865605%7Eacl%3D%2F%2A%7Eid%3D02304945348452418628990551793640%7Ehmac%3De3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e"
                 }
             ]
         },
@@ -5579,22 +5688,22 @@
             "quality": "Unknown",
             "servers": [
                 {
-                    "url": "https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8",
+                    "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8",
                     "quality": "Unknown",
                     "priority": 1,
                     "headers": [],
                     "source_file": "BD.m3u",
                     "server_number": 1,
-                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fstream.shariarsuvo.com%2Fhls6%2Frajdhaniweb.m3u8"
+                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fstream.shariarsuvo.com%2Fhls5%2Frajdhanicable.m3u8"
                 },
                 {
-                    "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8",
+                    "url": "https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8",
                     "quality": "Unknown",
                     "priority": 2,
                     "headers": [],
                     "source_file": "BD.m3u",
                     "server_number": 2,
-                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fstream.shariarsuvo.com%2Fhls5%2Frajdhanicable.m3u8"
+                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fstream.shariarsuvo.com%2Fhls6%2Frajdhaniweb.m3u8"
                 }
             ]
         },
@@ -5613,24 +5722,6 @@
                     "source_file": "BD.m3u",
                     "server_number": 1,
                     "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fm3uworld4k.paid4k.workers.dev%2Findex.m3u8"
-                }
-            ]
-        },
-        "ekushey_tv_480p_unknown": {
-            "id": "ekushey_tv_480p",
-            "name": "Ekushey TV (480p)",
-            "logo": "",
-            "group": "Unknown",
-            "quality": "Unknown",
-            "servers": [
-                {
-                    "url": "https://ekusheyserver.com/etvlivesn.m3u8",
-                    "quality": "Unknown",
-                    "priority": 1,
-                    "headers": [],
-                    "source_file": "BD.m3u",
-                    "server_number": 1,
-                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fekusheyserver.com%2Fetvlivesn.m3u8"
                 }
             ]
         },
@@ -5670,6 +5761,24 @@
                 }
             ]
         },
+        "pardesi_tv_india": {
+            "id": "pardesi_tv",
+            "name": "Pardesi TV",
+            "logo": "",
+            "group": "India",
+            "quality": "Unknown",
+            "servers": [
+                {
+                    "url": "http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8",
+                    "quality": "Unknown",
+                    "priority": 1,
+                    "headers": [],
+                    "source_file": "BD.m3u",
+                    "server_number": 1,
+                    "proxy_url": "https://your-server.com/proxy.php?url=http%3A%2F%2Fstream.pardesitv.online%2Fpardesi%2Ftracks-v1a1%2Fmono.m3u8"
+                }
+            ]
+        },
         "mtrspt_sports": {
             "id": "mtrspt",
             "name": "MTRSPT",
@@ -5688,21 +5797,21 @@
                 }
             ]
         },
-        "pardesi_tv_india": {
-            "id": "pardesi_tv",
-            "name": "Pardesi TV",
+        "horse_country_sports": {
+            "id": "horse_country",
+            "name": "Horse & Country",
             "logo": "",
-            "group": "India",
+            "group": "Sports",
             "quality": "Unknown",
             "servers": [
                 {
-                    "url": "http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8",
+                    "url": "https://hncfree-samsungau.amagi.tv/playlist.m3u8",
                     "quality": "Unknown",
                     "priority": 1,
                     "headers": [],
                     "source_file": "BD.m3u",
                     "server_number": 1,
-                    "proxy_url": "https://your-server.com/proxy.php?url=http%3A%2F%2Fstream.pardesitv.online%2Fpardesi%2Ftracks-v1a1%2Fmono.m3u8"
+                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fhncfree-samsungau.amagi.tv%2Fplaylist.m3u8"
                 }
             ]
         },
@@ -5742,24 +5851,6 @@
                 }
             ]
         },
-        "horse_country_sports": {
-            "id": "horse_country",
-            "name": "Horse & Country",
-            "logo": "",
-            "group": "Sports",
-            "quality": "Unknown",
-            "servers": [
-                {
-                    "url": "https://hncfree-samsungau.amagi.tv/playlist.m3u8",
-                    "quality": "Unknown",
-                    "priority": 1,
-                    "headers": [],
-                    "source_file": "BD.m3u",
-                    "server_number": 1,
-                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fhncfree-samsungau.amagi.tv%2Fplaylist.m3u8"
-                }
-            ]
-        },
         "hindi_hits_music": {
             "id": "hindi_hits",
             "name": "Hindi Hits",
@@ -5778,39 +5869,21 @@
                 }
             ]
         },
-        "shemaroo_bollywood_india": {
-            "id": "shemaroo_bollywood",
-            "name": "Shemaroo Bollywood",
+        "trace_sport_sports": {
+            "id": "trace_sport",
+            "name": "Trace Sport",
             "logo": "",
-            "group": "India",
+            "group": "Sports",
             "quality": "Unknown",
             "servers": [
                 {
-                    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8",
+                    "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8",
                     "quality": "Unknown",
                     "priority": 1,
                     "headers": [],
                     "source_file": "BD.m3u",
                     "server_number": 1,
-                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fcdn-uw2-prod.tsv2.amagi.tv%2Flinear%2Famg00864-shemarooenterta-shemabollywood-ono%2Fplaylist.m3u8"
-                }
-            ]
-        },
-        "dw_others": {
-            "id": "dw",
-            "name": "DW",
-            "logo": "",
-            "group": "Others",
-            "quality": "Unknown",
-            "servers": [
-                {
-                    "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
-                    "quality": "Unknown",
-                    "priority": 1,
-                    "headers": [],
-                    "source_file": "BD.m3u",
-                    "server_number": 1,
-                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fdwamdstream102.akamaized.net%2Fhls%2Flive%2F2015525%2Fdwstream102%2Fmaster.m3u8"
+                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Flightning-tracesport-samsungau.amagi.tv%2Fplaylist.m3u8"
                 }
             ]
         },
@@ -5850,21 +5923,39 @@
                 }
             ]
         },
-        "trace_sport_sports": {
-            "id": "trace_sport",
-            "name": "Trace Sport",
+        "dw_others": {
+            "id": "dw",
+            "name": "DW",
             "logo": "",
-            "group": "Sports",
+            "group": "Others",
             "quality": "Unknown",
             "servers": [
                 {
-                    "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8",
+                    "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
                     "quality": "Unknown",
                     "priority": 1,
                     "headers": [],
                     "source_file": "BD.m3u",
                     "server_number": 1,
-                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Flightning-tracesport-samsungau.amagi.tv%2Fplaylist.m3u8"
+                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fdwamdstream102.akamaized.net%2Fhls%2Flive%2F2015525%2Fdwstream102%2Fmaster.m3u8"
+                }
+            ]
+        },
+        "radio_bbc_radio": {
+            "id": "radio_bbc",
+            "name": "Radio BBC",
+            "logo": "",
+            "group": "Radio",
+            "quality": "Unknown",
+            "servers": [
+                {
+                    "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_vlow_sbr_v1/cfs/bbc_world_service_news_internet.m3u8",
+                    "quality": "Unknown",
+                    "priority": 1,
+                    "headers": [],
+                    "source_file": "BD.m3u",
+                    "server_number": 1,
+                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fa.files.bbci.co.uk%2Fms6%2Flive%2F3441A116-B12E-4D2F-ACA8-C1984642FA4B%2Faudio%2Fsimulcast%2Fhls%2Fnonuk%2Faudio_syndication_vlow_sbr_v1%2Fcfs%2Fbbc_world_service_news_internet.m3u8"
                 }
             ]
         },
@@ -5886,6 +5977,24 @@
                 }
             ]
         },
+        "shemaroo_bollywood_india": {
+            "id": "shemaroo_bollywood",
+            "name": "Shemaroo Bollywood",
+            "logo": "",
+            "group": "India",
+            "quality": "Unknown",
+            "servers": [
+                {
+                    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8",
+                    "quality": "Unknown",
+                    "priority": 1,
+                    "headers": [],
+                    "source_file": "BD.m3u",
+                    "server_number": 1,
+                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fcdn-uw2-prod.tsv2.amagi.tv%2Flinear%2Famg00864-shemarooenterta-shemabollywood-ono%2Fplaylist.m3u8"
+                }
+            ]
+        },
         "rongeen_tv_kids": {
             "id": "rongeen_tv",
             "name": "Rongeen TV",
@@ -5901,24 +6010,6 @@
                     "source_file": "BD.m3u",
                     "server_number": 1,
                     "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fserver.thelegitpro.in%2Frongeentv%2Frongeentv%2Ftracks-v1a1%2Fmono.m3u8"
-                }
-            ]
-        },
-        "radio_bbc_radio": {
-            "id": "radio_bbc",
-            "name": "Radio BBC",
-            "logo": "",
-            "group": "Radio",
-            "quality": "Unknown",
-            "servers": [
-                {
-                    "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_vlow_sbr_v1/cfs/bbc_world_service_news_internet.m3u8",
-                    "quality": "Unknown",
-                    "priority": 1,
-                    "headers": [],
-                    "source_file": "BD.m3u",
-                    "server_number": 1,
-                    "proxy_url": "https://your-server.com/proxy.php?url=https%3A%2F%2Fa.files.bbci.co.uk%2Fms6%2Flive%2F3441A116-B12E-4D2F-ACA8-C1984642FA4B%2Faudio%2Fsimulcast%2Fhls%2Fnonuk%2Faudio_syndication_vlow_sbr_v1%2Fcfs%2Fbbc_world_service_news_internet.m3u8"
                 }
             ]
         },
@@ -5962,6 +6053,6 @@
     "metadata": {
         "version": "2.0",
         "format": "grouped",
-        "last_updated": "2026-12-09T13:57:58+00:00"
+        "last_updated": "2026-12-10T04:53:23+00:00"
     }
 }
