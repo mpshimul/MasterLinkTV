@@ -1,8 +1,8 @@
 {
-    "total_entries": 327,
-    "unique_channels": 319,
+    "total_entries": 328,
+    "unique_channels": 320,
     "channels_with_multiple_servers": 8,
-    "total_servers": 327,
+    "total_servers": 328,
     "channels_with_headers": 43,
     "total_headers": 43,
     "groups": {
@@ -25,12 +25,12 @@
         "Football": 6,
         "Cricket": 7,
         "Promo": 1,
-        "Unknown": 2,
+        "Unknown": 3,
         "India": 3,
         "Others": 1,
         "Infotainment": 1
     },
-    "last_updated": "2026-12-20T00:17:46+00:00",
+    "last_updated": "2026-12-20T07:24:43+00:00",
     "source": "BD.m3u",
     "url": "https://github.com/abusaeeidx/IPTV-Scraper-Zilla/blob/main/BD.m3u"
 }
