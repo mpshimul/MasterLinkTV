@@ -1,12 +1,13 @@
 {
-    "total_entries": 327,
-    "unique_channels": 319,
+    "total_entries": 328,
+    "unique_channels": 320,
     "channels_with_multiple_servers": 8,
-    "total_servers": 327,
+    "total_servers": 328,
     "channels_with_headers": 44,
     "total_headers": 44,
     "groups": {
         "Welcome To Playz Tv New App": 1,
+        "Live Event": 1,
         "Akash Go": 3,
         "Bangla": 36,
         "Sports": 50,
@@ -19,18 +20,18 @@
         "Weather": 1,
         "Music": 5,
         "Urdhu": 1,
-        "Indian Bangla": 13,
+        "Indian Bangla": 14,
         "Radio": 8,
         "Latest": 10,
         "Football": 6,
         "Cricket": 7,
         "Promo": 1,
-        "Unknown": 4,
+        "Unknown": 3,
         "India": 2,
         "Others": 1,
         "Infotainment": 1
     },
-    "last_updated": "2027-01-01T04:46:16+00:00",
+    "last_updated": "2027-01-01T14:14:21+00:00",
     "source": "BD.m3u",
     "url": "https://github.com/abusaeeidx/IPTV-Scraper-Zilla/blob/main/BD.m3u"
 }
